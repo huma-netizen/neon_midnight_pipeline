@@ -28,7 +28,7 @@ PACK_TITLE = "Neon Midnight: Cyberpunk Night City"
 # ---- Model ------------------------------------------------------------------
 MODEL_ID = "cagliostrolab/animagine-xl-4.0"
 # Pin to a commit sha after your first download (generate.py logs it). "main" can change under you.
-MODEL_REVISION = "main"
+MODEL_REVISION = "2b7c1b397761bf5bd3cc42e5b39ec99314a75a96"
 MODEL_LICENSE_NAME = "CreativeML Open RAIL++-M"
 # Only the diffusers folders (skips the multi-GB single-file checkpoints in the repo root).
 MODEL_ALLOW = [
