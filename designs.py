@@ -22,14 +22,14 @@ class Design:
     tags: str
 
 
-PACK_STYLE = ("night, rain, wet ground, reflections, neon lights, cyan and magenta color palette, "
-              "cinematic lighting, volumetric light, detailed background, scenery")
+PACK_STYLE = ("night, rain, wet ground, reflections, neon lights, "
+              "cyan and magenta palette, cinematic lighting, detailed background")
 QUALITY = "year 2025, masterpiece, high score, great score, absurdres"
 
 FORMAT_TAGS = {
-    "phone": "vertical composition, dark gradient sky, empty space in upper area, main subject in middle of frame",
-    "desktop": "wide shot, panoramic, cinematic composition",
-    "tablet": "centered composition, symmetrical, main subject in center, balanced margins on all sides",
+    "phone": "vertical composition, dark gradient sky, empty space in upper area",
+    "desktop": "wide shot, panoramic",
+    "tablet": "centered composition, symmetrical, balanced margins",
 }
 
 NEGATIVE = (
@@ -86,7 +86,7 @@ BY_ID = {d.id: d for d in DESIGNS}
 
 
 def build_prompt(design: Design, device: str) -> str:
-    return ", ".join([design.tags, QUALITY, PACK_STYLE, FORMAT_TAGS[device]])
+    return ", ".join([design.tags, QUALITY, FORMAT_TAGS[device], PACK_STYLE])
 
 
 def design_number(design: Design) -> str:
