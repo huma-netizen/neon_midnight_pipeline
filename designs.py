@@ -22,9 +22,8 @@ class Design:
     tags: str
 
 
-PACK_STYLE = ("night, rain, wet ground, reflections, neon lights, "
-              "cyan and magenta palette, cinematic lighting, detailed background")
-QUALITY = "year 2025, masterpiece, high score, great score, absurdres"
+PACK_STYLE = "night, rain, wet ground, reflections, neon, cyan magenta"
+QUALITY = "year 2025, masterpiece, high score, absurdres"
 
 FORMAT_TAGS = {
     "phone": "vertical composition, dark gradient sky, empty space in upper area",
