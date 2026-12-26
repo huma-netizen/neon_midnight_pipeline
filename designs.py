@@ -86,7 +86,7 @@ BY_ID = {d.id: d for d in DESIGNS}
 
 
 def build_prompt(design: Design, device: str) -> str:
-    return ", ".join([design.tags, PACK_STYLE, FORMAT_TAGS[device], QUALITY])
+    return ", ".join([design.tags, QUALITY, PACK_STYLE, FORMAT_TAGS[device]])
 
 
 def design_number(design: Design) -> str:
