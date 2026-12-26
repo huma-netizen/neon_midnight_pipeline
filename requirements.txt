@@ -1,0 +1,19 @@
+# Core (GPU box). Install torch FIRST from https://pytorch.org/get-started/locally/ for your CUDA version.
+torch>=2.1
+torchvision>=0.16
+diffusers>=0.30,<1.0
+transformers>=4.44        # NOT run against transformers 5.x here; if diffusers fails to import, pin transformers<5
+accelerate>=0.33
+safetensors>=0.4
+huggingface_hub>=0.24
+# Upscaling (replaces realesrgan/basicsr - see upscale.py docstring)
+spandrel>=0.4.2           # inspected 0.4.2; depends on torch, torchvision, safetensors, einops
+# Gate + crop (verified API against these versions on CPU)
+dghs-imgutils>=0.19.0
+onnxruntime>=1.18         # use onnxruntime-gpu instead if you want GPU detectors
+opencv-python-headless>=4.9
+ImageHash>=4.3
+numpy>=1.26
+Pillow>=10.3
+# Optional: install guide PDF
+reportlab>=4.0

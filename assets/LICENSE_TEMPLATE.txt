@@ -1,0 +1,34 @@
+{{PACK_TITLE}}
+Copyright (c) {{YEAR}} {{SELLER}}. All rights reserved.
+
+PERSONAL LICENSE AGREEMENT
+
+This license grants the purchaser a non-exclusive, non-transferable right to
+download, install, and use the wallpapers contained in this pack on devices
+owned or controlled by the purchaser for personal, non-commercial use.
+
+YOU MAY:
+  - Use the wallpapers as personal device backgrounds.
+  - Share the ZIP file with members of your own household.
+  - Print a copy for personal use.
+
+YOU MAY NOT:
+  - Resell, sublicense, redistribute, or upload the files (in whole or in
+    part) to any website, marketplace, or file-sharing service.
+  - Use the wallpapers in commercial products, advertising, or merchandise.
+  - Claim authorship of the images.
+  - Use the wallpapers to train machine-learning models.
+  - Remove or alter this license, the file names, or embedded metadata.
+
+MODEL ATTRIBUTION
+{{MODEL_LINE}}
+The images were generated with an AI model and then refined, upscaled, and
+curated by a human. The model's license permits commercial use of generated
+outputs.
+
+NO WARRANTY
+The wallpapers are provided "as is", without warranty of any kind. {{SELLER}}
+is not liable for any damages arising from their use.
+
+CONTACT
+{{EMAIL}}

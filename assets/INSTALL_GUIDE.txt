@@ -1,0 +1,34 @@
+{{PACK_TITLE}} — INSTALL GUIDE
+==============================
+
+Thank you for purchasing! This pack contains wallpapers rendered natively for
+each device class — phone, desktop, and tablet.
+
+WHAT'S IN THE BOX
+-----------------
+  Phone    — 1440 x 3120  (19.5:9, fits modern lock screens)
+  Desktop  — 3840 x 2160  (16:9, 4K UHD)
+  Tablet   — 3072 x 3072  (1:1 master; crop for 3:4 or 4:3 as needed)
+
+Each ZIP contains `wallpapers/` with 20 JPEGs (full 4:4:4 chroma, sRGB ICC).
+
+HOW TO SET A WALLPAPER
+----------------------
+  iPhone:   Settings > Wallpaper > Add New Wallpaper > Photos
+  Android:  Long-press home screen > Wallpapers > Gallery
+  Windows:  Settings > Personalization > Background > Browse
+  macOS:    System Settings > Wallpaper > Add Photos
+  iPad:     Settings > Wallpaper > Photos
+
+TIPS FOR PHONE WALLPAPERS
+-------------------------
+The phone images are composed so the subject sits below the lock-screen clock
+(top ~30%) and above the dock (bottom ~12%). If your launcher's clock is
+lower, nudge the crop up slightly in your gallery.
+
+SUPPORT
+-------
+  {{EMAIL}}
+
+Image generation: {{MODEL_LINE}}
+{{YEAR}} {{SELLER}}
