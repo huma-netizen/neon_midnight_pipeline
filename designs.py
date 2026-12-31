@@ -22,7 +22,7 @@ class Design:
     tags: str
 
 
-PACK_STYLE = "night, rain, wet ground, reflections, neon, cyan magenta"
+PACK_STYLE = "night, rain, wet reflections, neon cyan magenta, cinematic lighting, intricate detail, depth of field"
 QUALITY = "year 2025, masterpiece, high score, absurdres"
 
 FORMAT_TAGS = {
@@ -79,6 +79,18 @@ DESIGNS: List[Design] = [
            "no humans, safe, aerial view, city grid, dense lights, fog, rooftops, towers"),
     Design("nm20", "blossoms-and-neon", "Blossoms and Neon", "none",
            "no humans, safe, small park, cherry blossoms, trees, path, city skyline background, glowing lanterns"),
+    Design("nm21", "neon-ronin", "Neon Ronin", "figure",
+           "1boy, male focus, adult, solo, safe, original character, cyberpunk samurai, glowing katana, "
+           "techwear haori, neon mask, standing in rain, dramatic rim light, from low angle"),
+    Design("nm22", "holo-idol", "Holo Idol", "figure",
+           "1girl, adult, solo, safe, original character, cyberpunk pop idol, holographic jacket, "
+           "glowing headphones, neon stage lights, rain mist, confident pose, upper body"),
+    Design("nm23", "chrome-courier", "Chrome Courier", "figure",
+           "1other, solo, safe, original character, cyberpunk courier, reflective visor helmet, "
+           "cropped techwear jacket, neon backpack, standing on skybridge, city lights bokeh"),
+    Design("nm24", "midnight-mecha-pilot", "Midnight Mecha Pilot", "figure",
+           "1girl, adult, solo, safe, original character, cyberpunk mecha pilot, flight suit, "
+           "helmet under arm, standing before giant mecha hangar, neon warning lights, cinematic"),
 ]
 
 BY_ID = {d.id: d for d in DESIGNS}

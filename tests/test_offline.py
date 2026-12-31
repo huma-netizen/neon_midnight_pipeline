@@ -31,10 +31,10 @@ def check(name: str, cond: bool, detail: str = "") -> None:
 
 def test_designs():
     print("designs")
-    check("20 designs", len(DESIGNS) == 20, f"got {len(DESIGNS)}")
-    check("unique ids", len({d.id for d in DESIGNS}) == 20)
-    check("unique slugs", len({d.slug for d in DESIGNS}) == 20)
-    check("ids nm01..nm20", {d.id for d in DESIGNS} == {f"nm{i:02d}" for i in range(1, 21)})
+    check("24 designs", len(DESIGNS) == 24, f"got {len(DESIGNS)}")
+    check("unique ids", len({d.id for d in DESIGNS}) == 24)
+    check("unique slugs", len({d.slug for d in DESIGNS}) == 24)
+    check("ids nm01..nm24", {d.id for d in DESIGNS} == {f"nm{i:02d}" for i in range(1, 25)})
     check("BY_ID matches", set(BY_ID) == {d.id for d in DESIGNS})
     check("all subjects valid", all(d.subject in ("none", "figure") for d in DESIGNS))
     for d in DESIGNS:
